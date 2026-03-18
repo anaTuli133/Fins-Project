@@ -1,6 +1,6 @@
 import React from "react";
 import { Container, Row, Col, Accordion } from "react-bootstrap";
-import "./featuresBenefitsmoreSection.css";
+import "./featuresbenefitsmoresection.css";
 import { FaLongArrowAltRight } from "react-icons/fa";
 
 const FeaturesBenefitsmoreSection = () => {
