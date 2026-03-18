@@ -51,11 +51,11 @@ To run this project locally, follow these steps:
 ├── public/              # Static files
 └── index.html           # Main HTML template
 
+```
 
----
 
 ## 🛡️ License
 Distributed under the **MIT License**. See `LICENSE` for more information.
 
----
+
 **Developed by [Anamika Saha](https://github.com/anaTuli133)**
