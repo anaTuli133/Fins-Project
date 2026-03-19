@@ -34,20 +34,21 @@ const ReadStudiesOne = () => {
         </Row>
 
         {/* Footer Info Section */}
-        <Row className="text-center footer-info">
-          <Col md={4}>
-            <h6>Client</h6>
-            <p>facebook.com</p>
-          </Col>
-          <Col md={4}>
-            <h6>Service</h6>
-            <p>Product Design</p>
-          </Col>
-          <Col md={4}>
-            <h6>Deliverable</h6>
-            <p>UI Screens, UX Flow & Prototype</p>
-          </Col>
-        </Row>
+        
+     <div class="footer-info-container">
+   <div class="footer-info-item">
+      <span class="info-label">Client</span>
+      <p class="info-text">facebook.com</p>
+   </div>
+   <div class="footer-info-item">
+      <span class="info-label">Service</span>
+      <p class="info-text">Product Design</p>
+   </div>
+   <div class="footer-info-item">
+      <span class="info-label">Deliverable</span>
+      <p class="info-text">UI Screens, UX Flow & Prototype</p>
+   </div>
+</div>
       </Container>
     </section>
   );

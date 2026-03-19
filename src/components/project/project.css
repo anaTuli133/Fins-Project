@@ -173,3 +173,59 @@
 .project-row {
   margin-bottom: 128px; 
 }
+
+/* --- Card 1 Specific Fix --- */
+
+.custom-card {
+    position: relative;
+    overflow: hidden;
+    height: 100%;
+    cursor: pointer; 
+}
+
+/* Overlay Color */
+.custom-card::after {
+    position: absolute;
+    content: '';
+    height: 100%;
+    width: 0%; 
+    background-color: rgba(28, 30, 83, 0.7); /* #1c1e538f */
+    left: 0;
+    top: 0;
+    transition: width 0.9s ease;
+    z-index: 1; 
+}
+
+.custom-card:hover::after {
+    width: 100%; 
+}
+
+/* Content Box */
+.custom-card-inner {
+    position: absolute;
+    width: 90%;
+    left: 0;
+    bottom: 50px;
+    z-index: 5; 
+    
+    /* Initially Hidden */
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+    transition: all 0.5s ease;
+}
+
+
+.custom-card:hover .custom-card-inner {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* Text alignment check */
+.custom-card-inner h2, 
+.custom-card-inner p, 
+.custom-card-inner a {
+    margin-left: 48px;
+    color: white;
+}

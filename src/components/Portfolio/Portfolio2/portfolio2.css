@@ -79,3 +79,61 @@
 .portfolio2-card:hover {
   transform: translateY(-5px);
 }
+/* ==========================================================================
+   PORTFOLIO 2 RESPONSIVE FIX (2 CARDS PER ROW)
+   ========================================================================== */
+
+@media (max-width: 767px) {
+    /* Row-ke flex thakle oita ensure kora */
+    .portfolio2-section .row {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        margin-right: -5px !important; /* Gap adjust */
+        margin-left: -5px !important;
+    }
+
+    /* Bootstrap column-ke force kora jate 50% width ney */
+    .portfolio2-section .col-md-4, 
+    .portfolio2-section .col-sm-6, 
+    .portfolio2-section .col-12 {
+        width: 50% !important; /* 2-ta column-er jonno */
+        flex: 0 0 50% !important;
+        max-width: 50% !important;
+        padding-right: 5px !important; /* Spacing komanoy jayga hobe */
+        padding-left: 5px !important;
+        margin-bottom: 15px;
+    }
+
+    /* Card-er bhitorer text ar button ektu choto kora jate fit hoy */
+    .portfolio2-card .card-title {
+        font-size: 14px !important;
+        font-weight: 600;
+    }
+
+    .portfolio2-card .card-body {
+        padding: 10px !important;
+    }
+
+    .portfolio2-card .btn {
+        font-size: 12px !important;
+        padding: 5px 0 !important;
+    }
+
+    /* Nav pills (Filter buttons) center kora */
+    .portfolio2-section .nav-pills {
+        justify-content: center !important;
+        gap: 5px;
+    }
+
+    .portfolio2-section .nav-pills .nav-link {
+        margin: 4px;
+        padding: 5px 10px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 400px) {
+    .portfolio2-card .card-title {
+        font-size: 13px !important;
+    }
+}

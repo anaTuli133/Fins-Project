@@ -1,3 +1,7 @@
+/* ==========================================================================
+   READ STUDIES SECTION & FOOTER INFO
+   ========================================================================== */
+
 .readstudies-section {
   padding: 128px 0;
   background: #fff;
@@ -14,7 +18,6 @@
   font-weight: 700;
   color: #1a1a1a;
   margin-bottom: 20px;
-  
 }
 
 .description {
@@ -30,15 +33,104 @@
   text-align: center;
 }
 
-.footer-info h6 {
+/* --- Horizontal Info Box Fix --- */
+.footer-info-container {
+  display: flex;
+  justify-content: flex-start; /* Ba-dik theke shuru hobe */
+  align-items: flex-start;
+  width: 100%;
+  margin-top: 40px;
+  gap: 80px; /* Protiti block-er majhe gap */
+  border-bottom: 1px solid #ECECF1;
+  padding-bottom: 40px;
+}
+
+/* Protiti vertical block (Label upore, Text niche) */
+.footer-info-item {
+  display: flex;
+  flex-direction: column; 
+  gap: 8px;
+}
+
+.footer-info-item h6 {
   font-size: 14px;
   color: #7a7a7a;
   font-weight: 600;
-  margin-bottom: 8px;
+  margin: 0; /* Extra margin remove kora hoyeche */
 }
 
-.footer-info p {
+.footer-info-item p {
   font-size: 16px;
   color: #1a1a1a;
   margin: 0;
+  font-weight: 500;
+}
+
+/* ==========================================================================
+   FULL RESPONSIVE CSS (Tablet & Mobile)
+   ========================================================================== */
+
+/* 1. Tablet Devices (Under 991px) */
+@media (max-width: 991px) {
+    .readstudies-section { padding: 80px 20px; }
+    .main-heading { font-size: 30px; }
+    
+    /* Project Cards Hover Logic */
+    .custom-card-inner, .custom-card2-inner, .custom-card3-inner, .left-side-inner {
+        opacity: 0 !important;
+        visibility: hidden !important;
+        transform: translateY(20px) !important;
+        transition: all 0.5s ease;
+    }
+
+    .custom-card:hover .custom-card-inner,
+    .custom-card2:hover .custom-card2-inner,
+    .custom-card3:hover .custom-card3-inner,
+    .left-side:hover .left-side-inner {
+        opacity: 1 !important;
+        visibility: visible !important;
+        transform: translateY(0) !important;
+    }
+
+    /* Info container gap adjust */
+    .footer-info-container {
+        gap: 40px;
+        flex-wrap: wrap;
+    }
+}
+
+/* 2. Mobile Devices (Under 767px) */
+@media (max-width: 767px) {
+    section, .readstudies-section { 
+      padding: 60px 15px;
+    }
+
+    .main-heading { font-size: 26px; }
+
+
+    .footer-info-container {
+        flex-direction: row; 
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap: 30px;
+        text-align: left;
+    }
+
+    .footer-info-item {
+        min-width: 140px;
+    }
+
+
+    .footer-contact-box {
+        flex-direction: row !important;
+        justify-content: space-between;
+        padding: 15px 10px;
+    }
+
+    .footer-links {
+        flex-direction: row !important;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
 }

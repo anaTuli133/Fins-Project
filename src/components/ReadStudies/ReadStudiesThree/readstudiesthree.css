@@ -1,31 +1,66 @@
+/* ==========================================================================
+   READ STUDIES KEYWORDS SECTION
+   ========================================================================== */
+
 .readstudies-keywords {
-  padding: 20px 0;
-  border-top: 1px solid #ddd;
-  border-bottom: 1px solid #ddd;
+  padding: 24px 0;
+  border-top: 1px solid #ECECF1;
+  border-bottom: 1px solid #ECECF1;
+  margin: 40px 0;
 }
 
 .keyword-title {
   font-size: 16px;
   font-weight: 600;
-  color: blue;
-  margin: 0;
+  color: #2405F2; 
+  margin-bottom: 20px;
+  display: flex;
   justify-content: center;
-    display: flex;
-    text-align: center;
+  text-align: center;
 }
+
 
 .keyword-list {
   list-style: none;
-  text-align: center;
   padding: 0;
   margin: 0;
   display: flex;
-  flex-wrap: wrap;
   justify-content: center;
-  gap: 30px;
+  gap: 40px; 
 }
 
 .keyword-list li {
-  font-size: 15px;
-  color: #444;
+  font-size: 16px;
+  color: #282938;
+  font-weight: 500;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ==========================================================================
+   RESPONSIVE 
+   ========================================================================== */
+
+/* 1. Mobile Devices (Under 767px) */
+@media (max-width: 767px) {
+    .keyword-list {
+        display: grid !important; 
+        grid-template-columns: repeat(3, 1fr) !important; 
+        gap: 20px 10px !important; 
+        text-align: center;
+    }
+
+    .keyword-list li {
+        font-size: 13px; 
+    }
+
+    .readstudies-keywords {
+        padding: 20px 10px;
+    }
+}
+
+/* 2. Extra Small Mobile (Under 400px) */
+@media (max-width: 400px) {
+    .keyword-list {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
 }

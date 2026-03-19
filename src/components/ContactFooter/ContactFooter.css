@@ -106,3 +106,88 @@
 .footer-links a:hover {
   color: #fcd77f;
 }
+
+/* ---Footer Responsive --- */
+
+/* 1. Tablets (Under 991px) */
+@media (max-width: 991px) {
+    .footer-section {
+        padding-top: 60px;
+    }
+
+    .footer-left-top {
+        padding: 20px;
+        text-align: center;
+    }
+
+    .footer-left {
+        align-items: center; 
+        margin-bottom: 40px;
+    }
+
+    .footer-right {
+        padding-left: 0;
+        text-align: center;
+        align-items: center;
+    }
+
+    .footer-icons {
+        justify-content: center;
+    }
+
+
+    .footer-contact-box {
+        flex-direction: row !important; 
+        justify-content: space-around;
+        gap: 20px;
+        text-align: left;
+        padding: 25px;
+    }
+}
+
+/* 2. Mobile Devices (Under 767px) */
+@media (max-width: 767px) {
+    .footer-section {
+        padding-top: 40px;
+    }
+
+    .footer-right h3 {
+        font-size: 22px;
+    }
+
+    .footer-contact-box {
+        flex-direction: row !important;
+        justify-content: space-between;
+        padding: 15px 10px;
+        gap: 10px;
+    }
+
+    .footer-contact-box h6 {
+        font-size: 13px;
+    }
+
+    .footer-contact-box p {
+        font-size: 11px;
+    }
+
+
+    .footer-bottom-container {
+        flex-direction: column; 
+        gap: 15px;
+        text-align: center;
+        padding: 20px 0;
+    }
+
+
+    .footer-links {
+        flex-direction: row !important; 
+        flex-wrap: wrap; 
+        justify-content: center;
+        gap: 15px;
+        width: 100%;
+    }
+    
+    .footer-links a {
+        font-size: 13px;
+    }
+}

@@ -138,3 +138,42 @@ section {
   cursor: pointer;
   justify-content: center;
 }
+
+
+
+/* ---  Responsive Hover --- */
+
+@media (max-width: 991px) {
+
+    .left-side-inner {
+        opacity: 0 !important;
+        visibility: hidden !important;
+        transform: translateY(20px) !important;
+        transition: all 0.5s ease-in-out;
+        
+    
+        left: 20px;
+        bottom: 5px;
+        width: 90%;
+    }
+
+
+    .left-side:hover .left-side-inner,
+    .left-side:active .left-side-inner,
+    .left-side:focus .left-side-inner {
+        opacity: 1 !important;
+        visibility: visible !important;
+        transform: translateY(0) !important;
+    }
+
+
+    .left-side::after {
+        width: 100%;
+        height: 100%;
+        background-color: rgba(28, 30, 83, 0.6); 
+    }
+
+    .left-side:hover::after {
+        background-color: rgba(28, 30, 83, 0.85) !important;
+    }
+}
